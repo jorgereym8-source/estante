@@ -1,0 +1,15 @@
+{
+  "name": "Estante",
+  "short_name": "Estante",
+  "description": "Mis series, películas y libros: lo que sigo, lo que he visto y lo que viene.",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "icons": [
+    { "src": "icon-180.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
