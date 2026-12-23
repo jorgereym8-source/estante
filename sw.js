@@ -1,5 +1,5 @@
 // Estante: guarda la app y las portadas para que abra sin conexión. Subir VERSION en cada cambio.
-const VERSION = 'estante-v1';
+const VERSION = 'estante-v2';
 const PORTADAS = 'estante-portadas';
 const MAX_PORTADAS = 400;
 const ARCHIVOS = ['./', './index.html', './style.css', './js/app.js', './js/datos.js', './js/fuentes.js', './manifest.webmanifest', './icon-180.png', './icon-512.png'];
